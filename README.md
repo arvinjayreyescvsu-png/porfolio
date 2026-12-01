@@ -1,2 +1,2 @@
 # porfolio
-arvin jay reyes personal protfolio
+arvin jay reyes personal portfolio
